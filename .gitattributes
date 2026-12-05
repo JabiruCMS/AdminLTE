@@ -6,3 +6,5 @@
 * .woff2 eol=lf
 *.png binary
 *.gif binary
+# committed third-party files (fonts, .exe, .dll): never convert line endings, they are binary
+node_modules/** -text
